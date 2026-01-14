@@ -30,3 +30,13 @@
     $router->put('/books/{book}', 'BookController@update');
     $router->patch('/books/{book}', 'BookController@update');
     $router->delete('/books/{book}', 'BookController@destroy');
+
+    /**
+     * Comments routes
+     */
+    $router->get('/comments', 'CommentController@index');
+    $router->post('/comments', 'CommentController@store');
+    $router->get('/comments/{comment}', 'CommentController@show');
+    $router->put('/comments/{comment}', 'CommentController@update');
+    $router->patch('/comments/{comment}', 'CommentController@update');
+    $router->delete('/comments/{comment}', 'CommentController@destroy');
